@@ -1,0 +1,5 @@
+#!/bin/bash
+
+reap -p "enter the name: " name
+echo "name: $name"
+
